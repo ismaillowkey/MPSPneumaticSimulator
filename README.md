@@ -1,12 +1,12 @@
-# 🏭 MPS Pneumatic Simulator — Modular Production System 3D & PLC Hub
+# 🏭 MPS Pneumatic Simulator — Simulasi Industri 3D, MPIO Studio & Electrical Simulation
 
 [![GitHub Release](https://img.shields.io/github/v/release/ismaillowkey/MPSPneumaticSimulator?color=0091DC&logo=github)](https://github.com/ismaillowkey/MPSPneumaticSimulator/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows)](https://github.com/ismaillowkey/MPSPneumaticSimulator/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20x64-0078D6?logo=windows)](https://github.com/ismaillowkey/MPSPneumaticSimulator/releases)
 [![Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-Freeware-10B981)](#)
 [![Saweria](https://img.shields.io/badge/Dukung-Saweria-E11D48?logo=heart)](https://saweria.co/ismaillowkey)
 
-Selamat datang di repositori resmi distribusi **MPS Pneumatic Simulator** dan kumpulan **Example Program PLC**. Aplikasi ini dirancang untuk mensimulasikan sistem mekatronika dan otomasi industri nyata (*Modular Production System*) secara 3D interaktif real-time yang dapat dikendalikan langsung oleh PLC fisik maupun software simulator PLC (Omron CX-Simulator, Mitsubishi GX Works 2 / GX Works 3 Simulator, Siemens S7-1200 / S7-1500, Modbus TCP, dan Haiwell).
+Selamat datang di repositori distribusi **MPS Pneumatic Simulator** dan kumpulan **Example Program PLC**. Aplikasi ini menyediakan lima modul stasiun simulasi industri, **MPIO Studio (Beta)** untuk merancang lini produksi 3D, serta **Electrical Simulation (Alpha)** untuk latihan rangkaian kontrol listrik. Modul simulasi dapat digunakan bersama PLC fisik maupun software simulator PLC yang didukung.
 
 ---
 
@@ -16,13 +16,13 @@ Unduh paket installer setup versi terbaru pada halaman **[GitHub Releases](https
 
 | Berkas | Platform | Tautan Unduhan |
 | :--- | :--- | :--- |
-| **MPS Pneumatic Simulator Setup v0.7.1** | Windows 10 / 11 (32-bit / 64-bit) | [Download Setup (.exe / .zip)](https://github.com/ismaillowkey/MPSPneumaticSimulator/releases/latest) |
+| **MPS Pneumatic Simulator Setup v0.9.18** | Windows 10 / 11 (x64) | [Download Setup (.zip)](https://github.com/ismaillowkey/MPSPneumaticSimulator/releases/latest) |
 
 ### Persyaratan Sistem
-* **Sistem Operasi:** Windows 10 atau Windows 11 (32-bit / 64-bit)
+* **Sistem Operasi:** Windows 10 atau Windows 11 (x64)
 * **Runtime:** .NET Framework 4.7.2 (terpasang secara bawaan di Windows 10/11)
+* **MPIO Studio:** Microsoft Edge WebView2 Runtime
 * **Grafis:** Direct3D / DirectX 9 ke atas (Hardware Accelerated)
-* **Ruang Penyimpanan:** ~35 MB
 
 ---
 
@@ -36,6 +36,10 @@ Unduh paket installer setup versi terbaru pada halaman **[GitHub Releases](https
 | :---: | :---: | :---: |
 | ![Pusat Katalog Stasiun](docs/images/screenshot-1.jpg) | ![Konfigurasi Alamat PLC](docs/images/screenshot-3.jpg) | ![Modul 3 Water Filling Station](docs/images/module3-screenshot1.jpg) |
 
+| MPIO Studio: Lini Konveyor & Live I/O | EP Studio: Rangkaian Elektropneumatik |
+| :---: | :---: |
+| ![MPIO Studio dengan lini konveyor 3D dan panel Live I/O](docs/images/screenshot-4.jpg) | ![EP Studio dengan rangkaian elektropneumatik](docs/images/screenshot-5.jpg) |
+
 ---
 
 ## 🎬 Video Demo & Cara Penggunaan
@@ -48,7 +52,7 @@ https://github.com/ismaillowkey/MPSPneumaticSimulator/raw/main/docs/videos/examp
 
 ---
 
-## ✨ 5 Modul Stasiun Simulasi Industri Utama
+## ✨ 5 Modul Stasiun Simulasi Industri
 
 MPS Pneumatic Simulator menyediakan 5 modul stasiun industri lengkap berstandar Festo Didactic & otomasi proses modern:
 
@@ -94,6 +98,18 @@ Simulasi lini produksi gabungan terpadu (*Modular Integrated Multi-Station*):
 * Menggabungkan stasiun pengeluaran benda kerja (Distributing) dan pemilahan (Sorting) dalam satu lintasan kerja kontinu.
 * **Antrean Seluncuran Benda Nyata (*Slide Queue Mechanics*):** Benda kerja yang meluncur akan tertata rapi di seluncuran tanpa menimpa satu sama lain (kapasitas hingga 5 benda per seluncuran).
 * Tombol interaktif pembersih seluncuran (*Clear Chute Workpieces*) dan sinkronisasi sinyal PLC gabungan untuk latihan pemrograman otomasi tingkat lanjut.
+
+---
+
+## 🧩 MPIO Studio (Beta)
+
+Workspace untuk merancang dan menjalankan lini produksi 3D. Susun conveyor, sensor, pemindai barcode, panel kontrol, display, dan part lain dari **Parts library**; atur alamat I/O untuk menghubungkan scene ke PLC. Tersedia contoh scene Conveyor Counter dan Conveyor with Barcode. Scene buatan pengguna dapat disimpan dan dibuka kembali sebagai file `.mpio`.
+
+## ⚡ Electrical Simulation (Alpha)
+
+Workbench interaktif untuk menyusun rangkaian listrik dan kontrol. Komponen yang tersedia meliputi MCB, PLC Omron CP2E, tombol, sensor proximity, pilot lamp, relay, dan kontaktor. Status **Alpha** berarti fitur ini masih dalam pengembangan.
+
+Menemukan bug atau punya usulan fitur? [Kirim feedback](https://forms.gle/MsvoKYCqEqijBGzx7).
 
 ---
 
